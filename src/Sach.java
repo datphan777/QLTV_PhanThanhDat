@@ -14,7 +14,7 @@ public class Sach {
         this.soLuong = soLuong;
         this.donGia = donGia;
     }
-    // Constructor 3: Đầy đủ 5 tham số (dùng cho bài Tuần 8)
+    // Constructor 3: Đầy đủ 5 tham số
     public Sach(String maSach, String ngayNhap, double donGia, int soLuong, String nhaXuatBan) {
         this.maSach = maSach;
         this.ngayNhap = ngayNhap;
